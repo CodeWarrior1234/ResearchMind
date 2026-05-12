@@ -1,4 +1,4 @@
-# AssistantAI — Multi-Agent Research Pipeline
+# AssistantAI - Multi-Agent Research Pipeline
 
 An agentic AI system built with LangGraph that 
 autonomously researches topics using a Researcher → Writer → Critic 
